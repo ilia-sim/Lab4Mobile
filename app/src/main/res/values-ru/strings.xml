@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Lab4Mobile</string>
+    <string name="place1_name">Эрмитаж</string>
+    <string name="place1_address">Дворцовая пл., 2</string>
+    <string name="place1_desc">Главный музей страны с огромной коллекцией искусства.</string>
+    <string name="place2_name">Подписные издания</string>
+    <string name="place2_address">Литейный пр., 57</string>
+    <string name="place2_desc">Старейший книжный магазин с уютной кофейней.</string>
+    <string name="place3_name">Новая Голландия</string>
+    <string name="place3_address">наб. Адмиралтейского канала, 2</string>
+    <string name="place3_desc">Современный остров-парк для прогулок и отдыха.</string>
+    <string name="place4_address">Кирочная ул., 8Б</string>
+    <string name="place4_desc">Популярный ресторан с авторской кухней.</string>
+    <string name="place5_name">Севкабель Порт</string>
+    <string name="place5_address">Кожевенная линия, 40</string>
+    <string name="place5_desc">Общественное пространство с видом на залив.</string>
+    <string name="city_menu">Меню</string>
+    <string name="title_str">Гид по Петербургу</string>
+    <string name="back_button">Назад</string>
+    <string name="app_ver">Версия 1.0.0</string>
+    <string name="app_desc">Это приложение поможет вам найти лучшие места для отдыха, прогулок и вкусного кофе в северной столице. Создано в рамках лабораторной работы по мобильной разработке.</string>
+    <string name="settings_title">Настройки</string>
+    <string name="theme_switcher_title">Темная тема</string>
+    <string name="theme_switcher_desc">Изменить внешний вид приложения</string>
+    <string name="notification_toggle_title">Уведомления</string>
+    <string name="notification_toggle_desc">Получать советы дня</string>
+    <string name="route1_title">Кофейни</string>
+    <string name="route2_title">Рестораны</string>
+    <string name="route3_title">Парки</string>
+    <string name="route4_title">О приложении</string>
+</resources>

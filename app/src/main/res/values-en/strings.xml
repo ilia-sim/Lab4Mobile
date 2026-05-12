@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Lab4Mobile</string>
+    <string name="place1_name">The Hermitage</string>
+    <string name="place1_address">2 Palace Square</string>
+    <string name="place1_desc">The country\'s main museum with a vast art collection.</string>
+    <string name="place2_name">Podpisnyye Izdaniya</string>
+    <string name="place2_address">57 Liteyny Ave</string>
+    <string name="place2_desc">The oldest bookstore with a cozy coffee shop.</string>
+    <string name="place3_name">New Holland</string>
+    <string name="place3_address">2 Admiralteysky Canal Embankment</string>
+    <string name="place3_desc">A modern island park for walks and recreation.</string>
+    <string name="place4_address">8B Kirochnaya St</string>
+    <string name="place4_desc">A popular restaurant featuring signature cuisine.</string>
+    <string name="place5_name">Sevkabel Port</string>
+    <string name="place5_address">40 Kozhevennaya Line</string>
+    <string name="place5_desc">A public space with a view of the gulf.</string>
+    <string name="city_menu">Menu</string>
+    <string name="title_str">A Guide to St. Petersburg</string>
+    <string name="back_button">Back</string>
+    <string name="app_ver">Version 1.0.0</string>
+    <string name="app_desc">This app will help you find the best spots for relaxation, walks, and great coffee in the northern capital. It was created as part of a mobile development lab project.</string>
+    <string name="settings_title">Settings</string>
+    <string name="theme_switcher_title">Dark theme</string>
+    <string name="theme_switcher_desc">Change the app\'s appearance</string>
+    <string name="notification_toggle_title">Notification</string>
+    <string name="notification_toggle_desc">Get daily tips</string>
+    <string name="route1_title">Coffee shops</string>
+    <string name="route2_title">Restaurants</string>
+    <string name="route3_title">Parks</string>
+    <string name="route4_title">About the app</string>
+</resources>
